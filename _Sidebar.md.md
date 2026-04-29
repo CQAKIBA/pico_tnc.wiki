@@ -1,6 +1,6 @@
 - [[PICO‐TNC D PLUS WIKI Home]]
   - [[TNCコマンド]]
-　- [[SSIDとは]]
+  - [[SSIDとは]]
   - [[Unproto]]
   - [[TOCALLフィールド]]
   - [[運用上の注意事項]]
