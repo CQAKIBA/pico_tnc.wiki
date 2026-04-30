@@ -1,4 +1,4 @@
-# PICO-TNC D+ は以下のコマンドを実装しています。
+# TNCコマンド一覧
 
 - 自局設定
   - MYCALL (mycall ja1umw-2)
