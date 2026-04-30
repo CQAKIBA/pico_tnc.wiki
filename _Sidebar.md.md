@@ -1,4 +1,5 @@
 - [[PICO‐TNC D PLUS WIKI Home]]
+  - [[はじめての使い方]]
   - [[TNCコマンド]]
   - [[SSIDとは]]
   - [[Unproto]]
